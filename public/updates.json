@@ -1,0 +1,1381 @@
+{
+  "site": "https://pwnedby.ai/",
+  "version": "1.7.0",
+  "evidence_reviewed": "2026-12-08",
+  "description": "Editorial and source-change history. Publication revisions, changed assessments, and refutations are distinct records.",
+  "releases": [
+    {
+      "version": "1.7.0",
+      "date": "2026-12-08",
+      "edition": "overview and transition plans",
+      "title": "New reader overview and separate transition tracker",
+      "baseline_version": "1.6.0",
+      "baseline_date": "2026-12-07",
+      "baseline_edition": "morning",
+      "added_sources": [
+        "source-74",
+        "source-75",
+        "source-76",
+        "source-77",
+        "source-78",
+        "source-79",
+        "source-80",
+        "source-81",
+        "source-82",
+        "source-83",
+        "source-84",
+        "source-85"
+      ],
+      "reassessed_sources": [],
+      "retained_sources": [
+        "source-01",
+        "source-02",
+        "source-03",
+        "source-04",
+        "source-05",
+        "source-06",
+        "source-07",
+        "source-08",
+        "source-09",
+        "source-10",
+        "source-11",
+        "source-12",
+        "source-13",
+        "source-14",
+        "source-15",
+        "source-16",
+        "source-17",
+        "source-18",
+        "source-19",
+        "source-20",
+        "source-21",
+        "source-22",
+        "source-23",
+        "source-24",
+        "source-25",
+        "source-26",
+        "source-27",
+        "source-28",
+        "source-29",
+        "source-30",
+        "source-31",
+        "source-32",
+        "source-33",
+        "source-34",
+        "source-35",
+        "source-36",
+        "source-37",
+        "source-38",
+        "source-39",
+        "source-40",
+        "source-41",
+        "source-42",
+        "source-43",
+        "source-44",
+        "source-45",
+        "source-46",
+        "source-47",
+        "source-48",
+        "source-49",
+        "source-50",
+        "source-51",
+        "source-52",
+        "source-53",
+        "source-54",
+        "source-55",
+        "source-56",
+        "source-57",
+        "source-58",
+        "source-59",
+        "source-60",
+        "source-61",
+        "source-62",
+        "source-63",
+        "source-64",
+        "source-65",
+        "source-66",
+        "source-67",
+        "source-68",
+        "source-69",
+        "source-70",
+        "source-71",
+        "source-72",
+        "source-73"
+      ],
+      "source_counts": {
+        "total": 85,
+        "newly_added": 12,
+        "reassessed": 0,
+        "retained": 73
+      },
+      "added_claims": [],
+      "claim_count": 35,
+      "timeline_event_count": 19,
+      "transition_record_count": 8,
+      "regional_schedule_count": 3,
+      "operational_milestone_count": 8,
+      "source_revisions": [],
+      "publisher_metadata": [
+        {
+          "source_id": "source-28",
+          "observed": "2026-12-08",
+          "footer_date": "2026-12-05",
+          "previous_observed_footer_date": "2026-12-04",
+          "diff_verified": false,
+          "note": "Update-footer metadata only; no substantive publisher edit established."
+        }
+      ],
+      "changed_assessments": [],
+      "editorial_changes": [
+        "Added an approximately 200-word Start here overview and three attributed excerpts directly below the hero.",
+        "Added separate company and government transition comparisons, eight upcoming milestones and expandable regional schedules.",
+        "Moved edition history below the briefing; the existing external-events timeline retains all 19 events.",
+        "Added cross-links between announcement and implementation dates, responsive cards, and transitions.json.",
+        "Preserved existing stable source IDs and extended the index with twelve baseline and scope sources."
+      ],
+      "retained_findings": [
+        "The core technical assessment and all 35 evidence ledger claims are retained.",
+        "Earlier roadmap acceleration is distinguished from the December response.",
+        "Announced plans are not completed deployments or evidence of attack cost."
+      ],
+      "refuted_sources": [],
+      "retracted_sources": [],
+      "verification_limits": [
+        "Assembly follows the approved content draft and primary-source review from December 8.",
+        "Comparison is against the retained v1.6.0 package, not a live-host byte comparison.",
+        "This release does not claim a fresh technical reassessment of every retained source.",
+        "No live website upload is performed by package assembly."
+      ]
+    },
+    {
+      "version": "1.6.0",
+      "date": "2026-12-07",
+      "edition": "morning",
+      "title": "International guidance and verification developments",
+      "baseline_version": "1.5.0",
+      "baseline_date": "2026-12-06",
+      "baseline_edition": "evening",
+      "added_sources": [
+        "source-58",
+        "source-59",
+        "source-60",
+        "source-61",
+        "source-62",
+        "source-63",
+        "source-64",
+        "source-65",
+        "source-66",
+        "source-67",
+        "source-68",
+        "source-69",
+        "source-70",
+        "source-71",
+        "source-72",
+        "source-73"
+      ],
+      "reassessed_sources": [
+        "source-14",
+        "source-39",
+        "source-57"
+      ],
+      "retained_sources": [
+        "source-01",
+        "source-02",
+        "source-03",
+        "source-04",
+        "source-05",
+        "source-06",
+        "source-07",
+        "source-08",
+        "source-09",
+        "source-10",
+        "source-11",
+        "source-12",
+        "source-13",
+        "source-15",
+        "source-16",
+        "source-17",
+        "source-18",
+        "source-19",
+        "source-20",
+        "source-21",
+        "source-22",
+        "source-23",
+        "source-24",
+        "source-25",
+        "source-26",
+        "source-27",
+        "source-28",
+        "source-29",
+        "source-30",
+        "source-31",
+        "source-32",
+        "source-33",
+        "source-34",
+        "source-35",
+        "source-36",
+        "source-37",
+        "source-38",
+        "source-40",
+        "source-41",
+        "source-42",
+        "source-43",
+        "source-44",
+        "source-45",
+        "source-46",
+        "source-47",
+        "source-48",
+        "source-49",
+        "source-50",
+        "source-51",
+        "source-52",
+        "source-53",
+        "source-54",
+        "source-55",
+        "source-56"
+      ],
+      "source_counts": {
+        "total": 73,
+        "newly_added": 16,
+        "reassessed": 3,
+        "retained": 54
+      },
+      "added_claims": [
+        "claim-asd",
+        "claim-nz-ncsc",
+        "claim-public-verification",
+        "claim-hybrid-implementation",
+        "claim-ias-verification"
+      ],
+      "claim_count": 35,
+      "source_revisions": [],
+      "publisher_metadata": [
+        {
+          "source_id": "source-64",
+          "date": "2026-12-07",
+          "diff_verified": false,
+          "note": "Displayed update date; no verified content revision."
+        }
+      ],
+      "changed_assessments": [
+        {
+          "id": "change-international-guidance",
+          "status": "expanded",
+          "current": "Add two national guidance statements with distinct urgency and scope.",
+          "source_ids": [
+            "source-60",
+            "source-61",
+            "source-62"
+          ]
+        },
+        {
+          "id": "change-research-oversight",
+          "status": "additional_attributed_evidence",
+          "current": "Add reporting and firsthand executive context; specific proposed rules not confirmed.",
+          "source_ids": [
+            "source-58",
+            "source-59"
+          ]
+        },
+        {
+          "id": "change-rsa-policy-scope",
+          "status": "scope_clarified",
+          "current": "NSS history, draft transition proposal and browser policy do not establish new factoring.",
+          "source_ids": [
+            "source-14",
+            "source-48",
+            "source-64",
+            "source-65",
+            "source-66"
+          ]
+        },
+        {
+          "id": "change-verification-watch",
+          "status": "monitoring_resource_added",
+          "current": "Add challenge monitoring with signature, scalar and resource distinctions.",
+          "source_ids": [
+            "source-63"
+          ]
+        },
+        {
+          "id": "change-formal-verification-context",
+          "status": "reported_progress",
+          "current": "Add reported direct theorem connection; full comparator and relevance unresolved.",
+          "source_ids": [
+            "source-67",
+            "source-68"
+          ]
+        },
+        {
+          "id": "change-hybrid-guidance",
+          "status": "implementation_context_added",
+          "current": "Add longstanding hybrid recommendations and implementation limits.",
+          "source_ids": [
+            "source-69",
+            "source-70",
+            "source-71",
+            "source-72",
+            "source-73"
+          ]
+        }
+      ],
+      "denied_claims": [],
+      "contradicted_claims": [],
+      "unverified_claims": [
+        "Production challenge status; private attack details; proof authorship and cryptanalytic relevance; proposed rules in force."
+      ],
+      "editorial_corrections": [],
+      "editorial_rules": [
+        "Preserve stable IDs and external-only timeline.",
+        "Owner-provided leads are not independent evidence; original and mirrored provenance distinguished.",
+        "Exclude speculative private attack costs and non-substantive reporting complaints.",
+        "Manual publication only."
+      ],
+      "retained_findings": [
+        "Central mathematical-origin attribution and practical exploitability assessment unchanged.",
+        "Earlier specific factual contradiction and attributed denial remain in their original releases."
+      ],
+      "refuted_sources": [],
+      "retracted_sources": [],
+      "refutation_note": "No new technical refutation or publisher retraction established; prior specific claim-level records preserved.",
+      "verification_limits": [
+        "Live site endpoints were inaccessible in the research review; approved v1.5.0 package recovered for assembly.",
+        "Reuters underlying informants not independently authenticated; interview transcript-assisted rather than independently listened to.",
+        "ECDLP production leaderboard status not established.",
+        "RSA article update metadata visible; exact diff unverified.",
+        "IAS full verification build not independently executed; exact commit timestamp unavailable.",
+        "Bernstein third-party social-post mirror previously retrieved, inaccessible on recheck.",
+        "OpenSSH development commit feed stale; no assurance of complete current coverage."
+      ],
+      "timeline_event_count": 19
+    },
+    {
+      "version": "1.5.0",
+      "date": "2026-12-06",
+      "edition": "evening",
+      "title": "Historical claims audited and source provenance clarified",
+      "baseline_version": "1.4.0",
+      "baseline_date": "2026-12-06",
+      "baseline_edition": "morning",
+      "added_sources": [
+        "source-48",
+        "source-49",
+        "source-50",
+        "source-51",
+        "source-52",
+        "source-53",
+        "source-54",
+        "source-55",
+        "source-56",
+        "source-57"
+      ],
+      "reassessed_sources": [
+        "source-08",
+        "source-17",
+        "source-39"
+      ],
+      "retained_sources": [
+        "source-01",
+        "source-02",
+        "source-03",
+        "source-04",
+        "source-05",
+        "source-06",
+        "source-07",
+        "source-09",
+        "source-10",
+        "source-11",
+        "source-12",
+        "source-13",
+        "source-14",
+        "source-15",
+        "source-16",
+        "source-18",
+        "source-19",
+        "source-20",
+        "source-21",
+        "source-22",
+        "source-23",
+        "source-24",
+        "source-25",
+        "source-26",
+        "source-27",
+        "source-28",
+        "source-29",
+        "source-30",
+        "source-31",
+        "source-32",
+        "source-33",
+        "source-34",
+        "source-35",
+        "source-36",
+        "source-37",
+        "source-38",
+        "source-40",
+        "source-41",
+        "source-42",
+        "source-43",
+        "source-44",
+        "source-45",
+        "source-46",
+        "source-47"
+      ],
+      "source_counts": {
+        "total": 57,
+        "newly_added": 10,
+        "reassessed": 3,
+        "retained": 44
+      },
+      "added_claims": [
+        "claim-policy-history",
+        "claim-curve-seeds",
+        "claim-nsa-foreknowledge",
+        "claim-ct-exposure",
+        "claim-google-report"
+      ],
+      "claim_count": 30,
+      "source_revisions": [],
+      "changed_assessments": [
+        {
+          "id": "change-policy-history",
+          "status": "historical_context_added",
+          "previous": "The briefing did not examine the 2015 policy parallel.",
+          "current": "Add the original policy and contemporary interpretations without treating the parallel as proof of prior attack knowledge.",
+          "source_ids": [
+            "source-48",
+            "source-49",
+            "source-50",
+            "source-51",
+            "source-55"
+          ]
+        },
+        {
+          "id": "change-curve-seed-provenance",
+          "status": "parameter_provenance_distinguished",
+          "previous": "Curve-seed history was not covered.",
+          "current": "Add the published seed-origin finding and verification account; distinguish provenance from cryptanalytic security.",
+          "source_ids": [
+            "source-52",
+            "source-53"
+          ]
+        },
+        {
+          "id": "change-certificate-measurement",
+          "status": "measurement_scope_qualified",
+          "previous": "The Chrome policy was covered without this measured issuance context.",
+          "current": "Attribute the certificate count and preserve its denominator and time period.",
+          "source_ids": [
+            "source-17",
+            "source-54"
+          ]
+        },
+        {
+          "id": "change-google-public-record",
+          "status": "specific_factual_claim_contradicted",
+          "previous": "The quoted social post alleges Google was silent.",
+          "current": "Google appears in the December 2 statement and published the December 3 Chrome response. This does not establish model capability.",
+          "source_ids": [
+            "source-08",
+            "source-17",
+            "source-56"
+          ]
+        },
+        {
+          "id": "change-google-capability-report",
+          "status": "attributed_reporting_added",
+          "previous": "This publication was not included in the morning edition.",
+          "current": "See the linked reporting note and its attribution boundaries.",
+          "source_ids": [
+            "source-39",
+            "source-57"
+          ]
+        }
+      ],
+      "denied_claims": [],
+      "contradicted_claims": [
+        {
+          "id": "google-silence",
+          "claim": "Google remained silent about the developments.",
+          "status": "contradicted_by_public_record",
+          "claim_source_id": "source-56",
+          "counterevidence_source_ids": [
+            "source-08",
+            "source-17"
+          ],
+          "scope": "Public participation and response only; not a finding about Gemini or private discovery."
+        }
+      ],
+      "unverified_claims": [
+        {
+          "id": "nsa-2015-foreknowledge",
+          "claim": "NSA possessed the same break in 2015 and used it to read Internet traffic.",
+          "claim_source_ids": [
+            "source-56"
+          ],
+          "status": "unverified",
+          "scope": "The historical policy documents do not establish the attack, exploitation, or a connection to the present discovery."
+        }
+      ],
+      "editorial_corrections": [
+        {
+          "id": "correction-industry-signatory-count",
+          "origin": "December 6 evening source review",
+          "previous": "Source 08’s category described eight companies.",
+          "replacement": "The current primary publication lists nine, including Meta. Correct the count without assigning an unverified publisher edit.",
+          "source_ids": [
+            "source-08"
+          ],
+          "classification": "editorial_count_corrected"
+        },
+        {
+          "id": "correction-measurement-denominator",
+          "origin": "December 6 social-claim audit",
+          "previous": "Certificate exposure can be misread as a website share or a future failure rate.",
+          "replacement": "Keep the stated November certificate denominator and qualify forecast limits.",
+          "source_ids": [
+            "source-54",
+            "source-55"
+          ],
+          "classification": "measurement_scope_clarified"
+        },
+        {
+          "id": "correction-social-source-attribution",
+          "origin": "December 6 social-claim audit",
+          "previous": "The quoted post’s stronger allegations could be attributed to Gupta or treated as corroboration.",
+          "replacement": "Record Gupta’s commentary and the quoted Binkg allegations separately.",
+          "source_ids": [
+            "source-55",
+            "source-56"
+          ],
+          "classification": "attribution_scope_distinguished"
+        }
+      ],
+      "editorial_rules": [
+        "Keep the timeline limited to external story events; preserve editorial releases here.",
+        "Treat historical parallels as context, and distinguish hypotheses from established attack knowledge.",
+        "Separate public-parameter seed provenance from secret keys, signing nonces, and cryptanalytic security.",
+        "Distinguish institutional participation, reported capabilities, named model attribution, and independent technical reproduction.",
+        "Correct specific contradicted assertions without labeling an entire source refuted.",
+        "Retain only substantive contrary assessments; omit reporting complaints and unsupported private-attack cost scenarios."
+      ],
+      "retained_findings": [
+        {
+          "statement": "The laboratories’ firsthand mathematical-discovery account remains central; the attack’s method and practical capability are unresolved.",
+          "source_ids": [
+            "source-39"
+          ]
+        },
+        {
+          "statement": "Public research, private findings, operational responses, and source provenance remain distinct.",
+          "source_ids": [
+            "source-03",
+            "source-16",
+            "source-39",
+            "source-41"
+          ]
+        },
+        {
+          "statement": "Earlier scoped denials remain in the December 5 release.",
+          "source_ids": [
+            "source-34",
+            "source-35",
+            "source-36"
+          ]
+        }
+      ],
+      "refuted_sources": [],
+      "retracted_sources": [],
+      "refutation_note": "One social assertion is contradicted by the public record; no whole-source refutation, theorem refutation, or publisher retraction established.",
+      "verification_limits": [
+        "Comparison uses the approved v1.4.0 morning package, not a verified live-host edition.",
+        "Historical primary documents were read through archives or author-hosted copies; version limits are recorded per source.",
+        "X originals were unavailable; readable copies were reviewed.",
+        "The CT counts were attributed rather than independently recomputed.",
+        "A company’s public response or an attributed capability report does not establish a named model, an attack specification, or independent reproduction.",
+        "Publisher update dates do not establish exact content differences.",
+        "Findings are bounded by the reviewed material."
+      ],
+      "timeline_event_count": 16
+    },
+    {
+      "version": "1.4.0",
+      "date": "2026-12-06",
+      "edition": "morning",
+      "title": "Concrete limits on a public algorithm and broader operational response",
+      "baseline_version": "1.3.0",
+      "baseline_date": "2026-12-05",
+      "baseline_edition": "afternoon",
+      "added_sources": [
+        "source-40",
+        "source-41",
+        "source-42",
+        "source-43",
+        "source-44",
+        "source-45",
+        "source-46",
+        "source-47"
+      ],
+      "reassessed_sources": [
+        "source-23",
+        "source-27"
+      ],
+      "retained_sources": [
+        "source-01",
+        "source-02",
+        "source-03",
+        "source-04",
+        "source-05",
+        "source-06",
+        "source-07",
+        "source-08",
+        "source-09",
+        "source-10",
+        "source-11",
+        "source-12",
+        "source-13",
+        "source-14",
+        "source-15",
+        "source-16",
+        "source-17",
+        "source-18",
+        "source-19",
+        "source-20",
+        "source-21",
+        "source-22",
+        "source-24",
+        "source-25",
+        "source-26",
+        "source-28",
+        "source-29",
+        "source-30",
+        "source-31",
+        "source-32",
+        "source-33",
+        "source-34",
+        "source-35",
+        "source-36",
+        "source-37",
+        "source-38",
+        "source-39"
+      ],
+      "source_counts": {
+        "total": 47,
+        "newly_added": 8,
+        "reassessed": 2,
+        "retained": 37
+      },
+      "added_claims": [
+        "claim-dlp-cost",
+        "claim-openssh",
+        "claim-owasp",
+        "claim-anssi"
+      ],
+      "claim_count": 25,
+      "source_revisions": [],
+      "changed_assessments": [
+        {
+          "id": "change-published-dlp-practicality",
+          "status": "specified_construction_qualified",
+          "previous": "The public DLP result was described primarily through its asymptotic and conditional scope.",
+          "current": "Add a version-specific practicality qualification.",
+          "source_ids": [
+            "source-23",
+            "source-41"
+          ]
+        },
+        {
+          "id": "change-openssh-development-response",
+          "status": "expanded_operational_evidence",
+          "previous": "The response record did not cover these OpenSSH development changes.",
+          "current": "Add code changes with release status checked separately.",
+          "source_ids": [
+            "source-42",
+            "source-43",
+            "source-44",
+            "source-45"
+          ]
+        },
+        {
+          "id": "change-owasp-report-adoption",
+          "status": "expanded_practitioner_response",
+          "previous": "Schneier’s allegation was recorded as an attributed report.",
+          "current": "Add its adoption in practitioner guidance without upgrading independent verification.",
+          "source_ids": [
+            "source-27",
+            "source-46",
+            "source-47"
+          ]
+        },
+        {
+          "id": "change-french-guidance",
+          "status": "expanded_jurisdictional_guidance",
+          "previous": "The guidance comparison did not include this French statement.",
+          "current": "Add French guidance with distinct qualification and migration scopes.",
+          "source_ids": [
+            "source-40"
+          ]
+        }
+      ],
+      "denied_claims": [],
+      "editorial_corrections": [
+        {
+          "id": "correction-dlp-target-version",
+          "origin": "December 6 morning research alert",
+          "previous": "The alert did not identify the analyzed manuscript version.",
+          "replacement": "Record the target-version and comparison limits in source-41.",
+          "source_ids": [
+            "source-23",
+            "source-41"
+          ],
+          "classification": "version_scope_narrowed"
+        },
+        {
+          "id": "correction-owasp-merge-date",
+          "origin": "December 6 morning research alert",
+          "previous": "The merge date did not distinguish UTC from Eastern time.",
+          "replacement": "Use December 4 Eastern for the merge; retain the UTC timestamp separately.",
+          "source_ids": [
+            "source-47"
+          ],
+          "classification": "timezone_scope_corrected"
+        },
+        {
+          "id": "correction-openssh-author-import-dates",
+          "origin": "December 6 morning research alert",
+          "previous": "Commit dates did not clearly separate upstream authoring from portable imports.",
+          "replacement": "Distinguish author timestamps from the December 5 portable imports.",
+          "source_ids": [
+            "source-42",
+            "source-43",
+            "source-44"
+          ],
+          "classification": "commit_date_roles_distinguished"
+        },
+        {
+          "id": "correction-external-event-timeline",
+          "origin": "December 6 editorial review",
+          "previous": "The timeline mixed external events with three site-update entries and a metadata-only preprint revision.",
+          "replacement": "Remove those four rows, recast December 5 as a publication event, and reserve the timeline for external developments. Preserve site-release history here.",
+          "source_ids": [
+            "source-23",
+            "source-39"
+          ],
+          "classification": "timeline_scope_corrected"
+        }
+      ],
+      "editorial_rules": [
+        "Retain documented analysis of identified published algorithms; exclude speculative private-attack cost scenarios.",
+        "Separate expected group operations, terms in a query, and bit-operation lower bounds.",
+        "Distinguish a specified construction’s practical limits from a refutation of its asymptotic theorem or the private discovery.",
+        "Treat operational guidance and development commits as responses, not independent cryptanalytic confirmation.",
+        "Keep external events in the timeline and site-release history in this change log.",
+        "Retain contrary assessments only when they challenge a substantive proposition, not merely the reporting or lack of disclosure."
+      ],
+      "retained_findings": [
+        {
+          "statement": "The firsthand discovery attribution remains the central assessment; methods and practical capability remain unresolved.",
+          "source_ids": [
+            "source-39"
+          ]
+        },
+        {
+          "statement": "The published lattice research remains separate from the private discovery.",
+          "source_ids": [
+            "source-03",
+            "source-06",
+            "source-16",
+            "source-39"
+          ]
+        },
+        {
+          "statement": "The earlier denied attribution remains recorded in the December 5 release; no new denial is established here.",
+          "source_ids": [
+            "source-34",
+            "source-35",
+            "source-36"
+          ]
+        }
+      ],
+      "refuted_sources": [],
+      "retracted_sources": [],
+      "refutation_note": "No theorem refutation or source retraction established; the efficiency critique is a scoped qualification.",
+      "verification_limits": [
+        "Comparison uses the retained v1.3.0 package.",
+        "Paper-access and version-comparison limits are recorded in source-41.",
+        "OpenSSH changes have development status; distribution deployment was not checked.",
+        "The OWASP change record was reviewed through GitHub API metadata and diff after web-reader retrieval failed.",
+        "Policy targets, guidance adoption, and code changes do not establish the private attack’s method or feasibility.",
+        "Revision and refutation findings cover the reviewed material."
+      ]
+    },
+    {
+      "version": "1.3.0",
+      "date": "2026-12-05",
+      "edition": "afternoon",
+      "title": "Firsthand discovery account and broader migration response",
+      "baseline_version": "1.2.0",
+      "baseline_date": "2026-12-04",
+      "baseline_edition": "afternoon",
+      "added_sources": [
+        "source-32",
+        "source-33",
+        "source-34",
+        "source-35",
+        "source-36",
+        "source-37",
+        "source-38",
+        "source-39"
+      ],
+      "reassessed_sources": [
+        "source-01",
+        "source-02",
+        "source-16",
+        "source-17",
+        "source-18",
+        "source-21"
+      ],
+      "retained_sources": [
+        "source-03",
+        "source-04",
+        "source-05",
+        "source-06",
+        "source-07",
+        "source-08",
+        "source-09",
+        "source-10",
+        "source-11",
+        "source-12",
+        "source-13",
+        "source-14",
+        "source-15",
+        "source-19",
+        "source-20",
+        "source-22",
+        "source-23",
+        "source-24",
+        "source-25",
+        "source-26",
+        "source-27",
+        "source-28",
+        "source-29",
+        "source-30",
+        "source-31"
+      ],
+      "source_revisions": [],
+      "publisher_additions": [
+        {
+          "source_id": "source-36",
+          "date": "2026-12-04",
+          "kind": "comment",
+          "locator": "comment #122",
+          "original_article_date": "2026-12-02",
+          "note": "A dated comment addition, not a newly published article or verified article revision."
+        }
+      ],
+      "changed_assessments": [
+        {
+          "id": "change-firsthand-mathematical-attribution",
+          "status": "evidence_category_upgraded",
+          "previous": "Mathematical cause inferred from official and vendor accounts.",
+          "current": "Classify the laboratory attribution as On record; practical capability remains unverified.",
+          "source_ids": [
+            "source-01",
+            "source-16",
+            "source-39"
+          ]
+        },
+        {
+          "id": "change-disclosure-stream-provenance",
+          "status": "firsthand_source_added",
+          "previous": "Stream separation attributed to the NCSC briefing.",
+          "current": "Use source-39 as the direct account; retain the earlier provenance.",
+          "source_ids": [
+            "source-16",
+            "source-39"
+          ]
+        },
+        {
+          "id": "change-browser-policy-reach",
+          "status": "expanded_operational_evidence",
+          "previous": "Recorded Chrome’s announced CA policy.",
+          "current": "Add Edge and WebView2 coverage with CA/subscriber scope preserved.",
+          "source_ids": [
+            "source-17",
+            "source-32"
+          ]
+        },
+        {
+          "id": "change-national-and-industry-response",
+          "status": "expanded_guidance",
+          "previous": "The response record emphasized UK, U.S. and certificate issuers.",
+          "current": "Add jurisdiction-specific guidance and further operational responses without conflating their authority or deadlines.",
+          "source_ids": [
+            "source-33",
+            "source-37",
+            "source-38"
+          ]
+        },
+        {
+          "id": "change-quantum-timeline-interpretation",
+          "status": "assessment_reweighted",
+          "previous": "Joyce’s explanation was presented alongside Mozilla’s classical characterization.",
+          "current": "Reweigh those interpretations against the firsthand account; no execution model is established.",
+          "source_ids": [
+            "source-18",
+            "source-21",
+            "source-39"
+          ]
+        }
+      ],
+      "denied_claims": [
+        {
+          "id": "denied-openai-p-equals-bqp",
+          "claim": "OpenAI possessed or had proved the alleged P=BQP result.",
+          "status": "attribution_denied",
+          "denial_source_ids": [
+            "source-34",
+            "source-35"
+          ],
+          "corroborating_source_ids": [
+            "source-36"
+          ],
+          "scope": "Denial of the attributed result; not a proof of P≠BQP or a rebuttal of narrower cryptanalytic discoveries.",
+          "verification": "Original X posts unavailable; copies reviewed, with directly readable commentary acknowledging Roberts’s denial."
+        }
+      ],
+      "editorial_corrections": [
+        {
+          "id": "correction-dec5-alert-assessment",
+          "origin": "December 5 morning research alert",
+          "previous": "Proposed leaving the central cryptanalytic assessment unchanged.",
+          "replacement": "The additional firsthand statement found during this review upgrades the origin attribution, while preserving the practical-capability uncertainty.",
+          "source_ids": [
+            "source-39"
+          ],
+          "classification": "proposal_superseded_by_additional_source"
+        },
+        {
+          "id": "correction-denial-timestamps",
+          "origin": "December 5 morning research alert",
+          "previous": "The denial timeline did not distinguish Chen’s displayed edit time from original publication.",
+          "replacement": "Record mirror edit metadata separately; do not claim a verified original publication timestamp.",
+          "source_ids": [
+            "source-35"
+          ],
+          "classification": "timestamp_scope_corrected"
+        }
+      ],
+      "editorial_rules": [
+        "Omit speculative attack-cost scenarios until their provenance and assumptions are established.",
+        "Retain documented estimates for identified published algorithms.",
+        "A contrary assessment must challenge a substantive proposition; reporting or disclosure complaints alone do not qualify.",
+        "Attribute claims and denials; distinguish joint statements, independent reproduction, operational responses, and completed deployment."
+      ],
+      "retained_findings": [
+        {
+          "statement": "The reviewed material does not establish an independently reproduced practical attack at deployed parameters.",
+          "source_ids": [
+            "source-27",
+            "source-39"
+          ]
+        },
+        {
+          "statement": "Classical-versus-quantum execution remains unresolved in the direct laboratory statement; retain Mozilla’s characterization as attributed.",
+          "source_ids": [
+            "source-18",
+            "source-39"
+          ]
+        },
+        {
+          "statement": "The published lattice attack’s documented resource assessment remains unchanged in this edition.",
+          "source_ids": [
+            "source-03",
+            "source-06"
+          ]
+        }
+      ],
+      "refuted_sources": [],
+      "retracted_sources": [],
+      "refutation_note": "No technical refutation or source retraction established. The specific denied attribution above is a separate record.",
+      "verification_limits": [
+        "This release compares the approved v1.2.0 package, not a verified copy of the live host.",
+        "Firsthand attribution does not provide an independently inspected method, proof, resource estimate, or affected-parameter list.",
+        "Original X posts were not directly retrieved; the source index links the reviewed copies and corroborating commentary.",
+        "Chen’s mirror displays last-edited metadata; Aaronson’s relevant comment postdates its containing article.",
+        "Binance’s original was indexed; its verified official-account recap supplied readable text.",
+        "Policy targets and organizational commitments are not verified completed deployments.",
+        "Revision, denial, and refutation findings cover the material reviewed, not every possible source."
+      ]
+    },
+    {
+      "version": "1.2.0",
+      "date": "2026-12-04",
+      "edition": "afternoon",
+      "title": "More specific allegations and concrete migration plans",
+      "baseline_version": "1.1.0",
+      "baseline_edition": "morning",
+      "added_sources": [
+        "source-27",
+        "source-28",
+        "source-29",
+        "source-30",
+        "source-31"
+      ],
+      "reassessed_sources": [
+        "source-17",
+        "source-21",
+        "source-22"
+      ],
+      "retained_sources": [
+        "source-01",
+        "source-02",
+        "source-03",
+        "source-04",
+        "source-05",
+        "source-06",
+        "source-07",
+        "source-08",
+        "source-09",
+        "source-10",
+        "source-11",
+        "source-12",
+        "source-13",
+        "source-14",
+        "source-15",
+        "source-16",
+        "source-18",
+        "source-19",
+        "source-20",
+        "source-23",
+        "source-24",
+        "source-25",
+        "source-26"
+      ],
+      "source_revisions": [
+        {
+          "source_id": "source-28",
+          "revision_date": "2026-12-04",
+          "original_publication_date": "2026-12-03",
+          "status": "publisher_update_metadata_confirmed",
+          "exact_diff_verified": false,
+          "note": "December 4 UTC footer verified; no specific textual change established."
+        }
+      ],
+      "changed_assessments": [
+        {
+          "id": "change-p256-explicit-report",
+          "status": "new_attributed_report",
+          "previous": "P-256 inferred from policy.",
+          "current": "An explicit allegation joins the policy evidence.",
+          "source_ids": [
+            "source-17",
+            "source-27"
+          ]
+        },
+        {
+          "id": "change-ca-operational-response",
+          "status": "expanded_operational_evidence",
+          "previous": "The briefing recorded Chrome’s CA-key policy and broader vendor migration plans.",
+          "current": "Add issuing-CA changes and dated MTC targets; distinguish CA keys, subscriber keys, recommendations, and planned deployment.",
+          "source_ids": [
+            "source-17",
+            "source-28",
+            "source-29",
+            "source-30"
+          ]
+        },
+        {
+          "id": "change-bitcoin-proposals",
+          "status": "expanded_migration_response",
+          "previous": "Developer response absent.",
+          "current": "Add the proposal timetable as a migration response, not independent confirmation.",
+          "source_ids": [
+            "source-31"
+          ]
+        },
+        {
+          "id": "change-contrary-evidence-scope",
+          "status": "evidence_roles_clarified",
+          "previous": "The morning release grouped Joyce’s reassurance and RSA reporting as contrary assessments.",
+          "current": "Classify Joyce as a competing quantum-timeline interpretation and the RSA reporting as a scope qualification; neither refutes a concrete discovery.",
+          "source_ids": [
+            "source-21",
+            "source-22"
+          ]
+        }
+      ],
+      "editorial_corrections": [
+        {
+          "id": "correction-afternoon-source-dates",
+          "origin": "December 4 afternoon review",
+          "previous": "New additions could be mistaken for publications issued after the morning review.",
+          "replacement": "All five are new to this briefing, originally published December 3. Separate undated addenda, publisher update metadata, and verified content changes.",
+          "source_ids": [
+            "source-27",
+            "source-28",
+            "source-29",
+            "source-30",
+            "source-31"
+          ],
+          "classification": "publication_and_review_dates_distinguished"
+        },
+        {
+          "id": "correction-contrary-evidence-selection",
+          "origin": "User’s December 4 editorial direction",
+          "previous": "The prior framing could include objections to reporting or nondisclosure as contrary evidence.",
+          "replacement": "Include contrary assessments only when they challenge the central discovery thesis; exclude complaints about disclosure or reporting.",
+          "source_ids": [],
+          "classification": "editorial_scope_narrowed"
+        }
+      ],
+      "editorial_rules": [
+        "Omit speculative attack-cost scenarios whose assumptions and provenance are not established.",
+        "Retain cost discussion tied to specified published algorithms and clearly identified parameters.",
+        "Distinguish an attributed break claim from a demonstrated practical attack, and operational responses from independent cryptanalytic confirmation."
+      ],
+      "retained_findings": [
+        {
+          "statement": "The central assessment remains that an actual security-relevant discovery motivated accelerated migration; its exact mechanism and practical reach remain unresolved.",
+          "source_ids": [
+            "source-16",
+            "source-18",
+            "source-27"
+          ]
+        },
+        {
+          "statement": "No practical production-scale break was independently established in the material reviewed for this release.",
+          "source_ids": [
+            "source-16",
+            "source-27"
+          ]
+        },
+        {
+          "statement": "The published lattice result remains distinct from the private discovery; no change to the morning treatment is made here.",
+          "source_ids": [
+            "source-03",
+            "source-06",
+            "source-16"
+          ]
+        }
+      ],
+      "refuted_sources": [],
+      "retracted_sources": [],
+      "refutation_note": "No technical refutation or retraction was established in this review. Competing interpretations and scope limits are not recorded as refutations.",
+      "verification_limits": [
+        "This is an incremental update against version 1.1.0; publication dates are distinct from addition dates.",
+        "Undated addendum; no independent capability validation.",
+        "GTS publisher revision metadata is confirmed; the precise revision diff is not.",
+        "CA roadmaps and Bitcoin proposal targets are plans, not completed deployments or independent demonstrations of the private result.",
+        "Refutation findings cover the reviewed material, not every possible source."
+      ]
+    },
+    {
+      "version": "1.1.0",
+      "date": "2026-12-04",
+      "title": "Separate discoveries, concrete policy changes, and contrary assessments",
+      "baseline_version": "1.0.0",
+      "added_sources": [
+        "source-16",
+        "source-17",
+        "source-18",
+        "source-19",
+        "source-20",
+        "source-21",
+        "source-22",
+        "source-23",
+        "source-24",
+        "source-25",
+        "source-26"
+      ],
+      "reassessed_sources": [
+        "source-01",
+        "source-02",
+        "source-07",
+        "source-09",
+        "source-10",
+        "source-11",
+        "source-14"
+      ],
+      "retained_sources": [
+        "source-03",
+        "source-04",
+        "source-05",
+        "source-06",
+        "source-08",
+        "source-12",
+        "source-13",
+        "source-15"
+      ],
+      "source_revisions": [
+        {
+          "source_id": "source-23",
+          "revision_date": "2026-12-03",
+          "first_received": "2026-11-24",
+          "status": "archive_revision_record_confirmed",
+          "exact_diff_verified": false,
+          "note": "Archive revision confirmed; exact changes not established."
+        }
+      ],
+      "changed_assessments": [
+        {
+          "id": "change-disclosure-separation",
+          "status": "superseded_assessment",
+          "previous": "Public/private overlap unresolved.",
+          "current": "NCSC distinguishes the discoveries; technical details remain unavailable.",
+          "source_ids": [
+            "source-16"
+          ]
+        },
+        {
+          "id": "change-classical-characterization",
+          "status": "qualified_assessment",
+          "previous": "Private findings not classified as classical or quantum.",
+          "current": "Add Mozilla’s classical characterization with its lack-of-disclosure caveat.",
+          "source_ids": [
+            "source-18",
+            "source-21"
+          ]
+        },
+        {
+          "id": "change-p256-policy",
+          "status": "new_policy_evidence",
+          "previous": "Historical NSA key-size preferences were weak identifying evidence.",
+          "current": "Add the new Chrome policy; retain uncertainty about other curves and practical attacks.",
+          "source_ids": [
+            "source-09",
+            "source-17"
+          ]
+        },
+        {
+          "id": "change-migration-guidance",
+          "status": "expanded_guidance",
+          "previous": "Briefing emphasized the UK timetable.",
+          "current": "Add the U.S. standards and vendor developments without conflating scopes or plans with completion.",
+          "source_ids": [
+            "source-07",
+            "source-17",
+            "source-19",
+            "source-20"
+          ]
+        },
+        {
+          "id": "change-contrary-evidence",
+          "status": "conflicting_assessments_recorded",
+          "previous": "Contrary interpretations were less prominent.",
+          "current": "Add Joyce’s reassurance and attributed RSA reporting; neither resolves the underlying technical uncertainty.",
+          "source_ids": [
+            "source-02",
+            "source-21",
+            "source-22"
+          ]
+        }
+      ],
+      "editorial_corrections": [
+        {
+          "id": "correction-public-algorithms",
+          "origin": "December 4 research alert",
+          "previous": "A blanket statement that no publicly inspectable attack algorithm exists.",
+          "replacement": "Public theoretical algorithms exist. No public method has been identified and independently validated as the private capability with practical costs demonstrated at deployed parameters.",
+          "source_ids": [
+            "source-23",
+            "source-24",
+            "source-25"
+          ],
+          "classification": "overbroad_wording_corrected"
+        },
+        {
+          "id": "correction-confidence-bars",
+          "origin": "December 4 research alert",
+          "previous": "Subjective percentage-width confidence bars.",
+          "replacement": "Use evidence categories and explain uncertainty without unsupported numerical precision.",
+          "source_ids": [],
+          "classification": "presentation_corrected"
+        },
+        {
+          "id": "correction-curve-grouping",
+          "origin": "December 4 research alert synthesis",
+          "previous": "Grouping P-256, X25519, and Ed25519 too broadly.",
+          "replacement": "Identify each algorithm, use, and policy separately. A policy response does not demonstrate a practical break.",
+          "source_ids": [
+            "source-17",
+            "source-18"
+          ],
+          "classification": "inference_narrowed"
+        }
+      ],
+      "retained_findings": [
+        {
+          "statement": "The reviewed material does not establish a practical production-scale RSA or elliptic-curve break.",
+          "source_ids": [
+            "source-01",
+            "source-02",
+            "source-16",
+            "source-17",
+            "source-18",
+            "source-23"
+          ]
+        },
+        {
+          "statement": "The disclosed lattice attack remains prohibitively costly at standardized parameters; its illustrative unit is quantum operations, not qubits.",
+          "source_ids": [
+            "source-03",
+            "source-06"
+          ]
+        },
+        {
+          "statement": "Published guidance continues to support PQC migration and algorithm agility.",
+          "source_ids": [
+            "source-03",
+            "source-07",
+            "source-19",
+            "source-26"
+          ]
+        },
+        {
+          "statement": "Formal verification must be read with the exact theorem, hypotheses, and modelled costs in view.",
+          "source_ids": [
+            "source-04",
+            "source-05",
+            "source-13",
+            "source-24",
+            "source-25"
+          ]
+        }
+      ],
+      "refuted_sources": [],
+      "retracted_sources": [],
+      "refutation_note": "No reviewed source was established to be refuted or retracted. Corrections to this site or its research alert are not source retractions. Conflicting assessments remain attributed.",
+      "verification_limits": [
+        "Live-site retrieval failed; comparison used retained December 3 files.",
+        "Private findings remain inaccessible; no independently reproduced production-scale result was identified.",
+        "FT content was available through indexed text, not direct paywalled access.",
+        "The DLP revision diff and complete proof dependencies were not independently verified.",
+        "Revision and refutation findings cover only the material reviewed."
+      ]
+    },
+    {
+      "version": "1.0.0",
+      "date": "2026-12-03",
+      "title": "Initial evidence snapshot",
+      "added_sources": [
+        "source-01",
+        "source-02",
+        "source-03",
+        "source-04",
+        "source-05",
+        "source-06",
+        "source-07",
+        "source-08",
+        "source-09",
+        "source-10",
+        "source-11",
+        "source-12",
+        "source-13",
+        "source-14",
+        "source-15"
+      ],
+      "note": "Initial static briefing separating public research, official acknowledgements, assessments, and unverified practical-break claims."
+    }
+  ],
+  "edition": "morning"
+}

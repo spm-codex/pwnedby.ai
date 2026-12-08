@@ -1,0 +1,330 @@
+{
+  "schema_version": 1,
+  "site": "https://pwnedby.ai/",
+  "version": "1.7.0",
+  "reviewed": "2026-12-08",
+  "description": "Published plans and policies; target windows retain source precision and do not establish completed deployment.",
+  "records": [
+    {
+      "id": "labs",
+      "anchor": "transition-labs",
+      "group": "company",
+      "organization_and_scope": "Anthropic and OpenAI — their own systems",
+      "earlier_published_plan": "A schedule several years away; an exact original date was not disclosed.",
+      "december_position": "First half of 2027, with critical systems earlier; announced December 5.",
+      "change_status": "Earlier target published",
+      "change_summary": "Earlier target published. The statement does not support calculating an exact number of years saved.",
+      "source_ids": [
+        "source-39"
+      ],
+      "source_dates": [
+        "2026-12-05"
+      ],
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "cloudflare",
+      "anchor": "transition-cloudflare",
+      "group": "company",
+      "organization_and_scope": "Cloudflare — products and internal infrastructure",
+      "earlier_published_plan": "2029, published April 7, 2026.",
+      "december_position": "End-2027, announced December 3.",
+      "change_status": "Earlier target published",
+      "change_summary": "Completion target advanced by two years. Authentication is included.",
+      "source_ids": [
+        "source-74",
+        "source-20"
+      ],
+      "source_dates": [
+        "2026-04-07",
+        "2026-12-03"
+      ],
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "google",
+      "anchor": "transition-google",
+      "group": "company",
+      "organization_and_scope": "Google — PQC migration program",
+      "earlier_published_plan": "2029, announced March 25, 2026.",
+      "december_position": "2029 reiterated December 4, with portions of the work being accelerated.",
+      "change_status": "Existing target retained; work accelerating",
+      "change_summary": "Existing target retained; work accelerating. Some physical components may extend beyond 2029; customer applications have their own responsibilities.",
+      "source_ids": [
+        "source-75",
+        "source-77",
+        "source-76"
+      ],
+      "source_dates": [
+        "2026-03-25",
+        "2026-12-04"
+      ],
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "microsoft",
+      "anchor": "transition-microsoft",
+      "group": "company",
+      "organization_and_scope": "Microsoft — Quantum Safe Program",
+      "earlier_published_plan": "2029, announced June 30, 2026. Its August 2025 target had been 2033.",
+      "december_position": "No replacement December completion date was located in the reviewed sources.",
+      "change_status": "No revised date located",
+      "change_summary": "The documented acceleration predates December.",
+      "source_ids": [
+        "source-79",
+        "source-78"
+      ],
+      "source_dates": [
+        "2025-08-20",
+        "2026-06-30"
+      ],
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "nsa",
+      "anchor": "transition-nsa",
+      "group": "guidance",
+      "organization_and_scope": "NSA — U.S. National Security Systems",
+      "earlier_published_plan": "October 1 guidance: new commercial NSS must support PQC from 2027; legacy systems unable to support it phased out by 2030.",
+      "december_position": "December 2 urges immediate acceleration and prioritizes difficult-to-replace trust dependencies.",
+      "change_status": "Action accelerated",
+      "change_summary": "Faster action urged; no replacement calendar deadline in the statement. Capability, procurement and retirement milestones have different endpoints.",
+      "source_ids": [
+        "source-80",
+        "source-01"
+      ],
+      "source_dates": [
+        "2026-10-01",
+        "2026-12-02"
+      ],
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "nist",
+      "anchor": "transition-nist",
+      "group": "guidance",
+      "organization_and_scope": "NIST — public-key algorithm transition",
+      "earlier_published_plan": "Final IR 8547, published October 27: quantum-vulnerable public-key algorithms deprecated after 2030, disallowed under NIST standards and guidelines after 2035, with earlier scoped federal requirements.",
+      "december_position": "December 3 announces a forthcoming, more aggressive deprecation timetable.",
+      "change_status": "Revision announced; dates pending",
+      "change_summary": "Revision announced; replacement dates pending in the reviewed statement.",
+      "source_ids": [
+        "source-82",
+        "source-81",
+        "source-19"
+      ],
+      "source_dates": [
+        "2026-10-27",
+        "2026-12-03"
+      ],
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "uk",
+      "anchor": "transition-uk",
+      "group": "guidance",
+      "organization_and_scope": "UK NCSC — recommended migration milestones",
+      "earlier_published_plan": "March 2025: planning and assessment by 2028; highest-priority activities by 2031; migration by 2035.",
+      "december_position": "December 2 reaffirms the existing schedule and specifies January 1, 2031 for highest-priority actions.",
+      "change_status": "Schedule reaffirmed",
+      "change_summary": "Schedule reaffirmed.",
+      "source_ids": [
+        "source-83",
+        "source-07"
+      ],
+      "source_dates": [
+        "2025-03-20",
+        "2026-12-02"
+      ],
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "australia",
+      "anchor": "transition-australia",
+      "group": "guidance",
+      "organization_and_scope": "Australia ASD/ACSC — recommended organizational migration",
+      "earlier_published_plan": "September 2025 guidance: refined plan by end-2026; start by end-2028; complete by end-2030.",
+      "december_position": "December 3 urges organizations to begin now and retain a refined plan by end-2026.",
+      "change_status": "Action accelerated",
+      "change_summary": "Earlier action urged; no new completion target announced.",
+      "source_ids": [
+        "source-61",
+        "source-60"
+      ],
+      "source_dates": [
+        "2025-09-22",
+        "2026-12-03"
+      ],
+      "reviewed": "2026-12-08"
+    }
+  ],
+  "regional_schedules": [
+    {
+      "id": "singapore",
+      "anchor": "transition-singapore",
+      "jurisdiction": "Singapore",
+      "published_milestones": "CII owners must complete migration by end-2031; other digitally dependent organizations are encouraged to finish by 2035.",
+      "december_status": "December 4 explicitly retains the existing schedule and encourages earlier completion where feasible.",
+      "source_ids": [
+        "source-33"
+      ],
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "eu",
+      "anchor": "transition-eu",
+      "jurisdiction": "European Union coordinated roadmap",
+      "published_milestones": "Member States should begin transition by end-2026; high-risk uses by end-2030.",
+      "december_status": "No December replacement deadline located in the reviewed sources. These are roadmap recommendations; the policy page was updated November 25.",
+      "source_ids": [
+        "source-84"
+      ],
+      "reviewed": "2026-12-08"
+    },
+    {
+      "id": "canada",
+      "anchor": "transition-canada",
+      "jurisdiction": "Government of Canada",
+      "published_milestones": "Begin transition by April 1, 2028; high-priority systems complete by end-2031, remaining systems by end-2035.",
+      "december_status": "No December replacement deadline located in the reviewed sources. The policy concerns applicable government systems through Protected B; more sensitive systems require separate advice.",
+      "source_ids": [
+        "source-85"
+      ],
+      "reviewed": "2026-12-08"
+    }
+  ],
+  "operational_milestones": [
+    {
+      "id": "foundations",
+      "anchor": "milestone-foundations",
+      "target_window": "End-2026",
+      "milestone": "Cloudflare: foundational internal components ready for PQC.",
+      "kind": "Enabling capability",
+      "scope_note": "Enabling capability.",
+      "announced": "December 3, 2026",
+      "status": "announced",
+      "completion_verified": false,
+      "source_ids": [
+        "source-20"
+      ]
+    },
+    {
+      "id": "gts-test",
+      "anchor": "milestone-gts-test",
+      "target_window": "January 2027",
+      "milestone": "Google Trust Services: MTC test endpoint.",
+      "kind": "Testing availability",
+      "scope_note": "Testing availability; no exact production date in the statement.",
+      "announced": "December 3, 2026",
+      "status": "announced",
+      "completion_verified": false,
+      "source_ids": [
+        "source-28"
+      ]
+    },
+    {
+      "id": "letsencrypt-mtc",
+      "anchor": "milestone-letsencrypt-mtc",
+      "target_window": "Early February 2027",
+      "milestone": "Let’s Encrypt: target for general MTC availability.",
+      "kind": "Conditional availability target",
+      "scope_note": "Conditional deployment target, dependent on engineering and ecosystem coordination.",
+      "announced": "December 3, 2026",
+      "status": "announced",
+      "completion_verified": false,
+      "source_ids": [
+        "source-30"
+      ]
+    },
+    {
+      "id": "ca-trust",
+      "anchor": "milestone-ca-trust",
+      "target_window": "March 15, 2027",
+      "milestone": "Chrome and Edge/WebView2: planned distrust of certificate chains with P-256 CA keys.",
+      "kind": "Interim trust-policy change",
+      "scope_note": "Interim CA trust policy; a switch to stronger classical CA keys does not complete PQC migration.",
+      "announced": "December 3–4, 2026",
+      "status": "announced",
+      "completion_verified": false,
+      "source_ids": [
+        "source-17",
+        "source-32"
+      ]
+    },
+    {
+      "id": "cloudflare-mtc",
+      "anchor": "milestone-cloudflare-mtc",
+      "target_window": "End of Q1 2027",
+      "milestone": "Cloudflare: ready to issue post-quantum MTCs.",
+      "kind": "Issuance readiness",
+      "scope_note": "Issuance readiness.",
+      "announced": "December 3, 2026",
+      "status": "announced",
+      "completion_verified": false,
+      "source_ids": [
+        "source-20"
+      ]
+    },
+    {
+      "id": "labs",
+      "anchor": "milestone-labs",
+      "target_window": "First half of 2027",
+      "milestone": "Anthropic and OpenAI: migrate their own systems, with critical systems earlier.",
+      "kind": "Organization migration target",
+      "scope_note": "Organization migration target.",
+      "announced": "December 5, 2026",
+      "status": "announced",
+      "completion_verified": false,
+      "source_ids": [
+        "source-39"
+      ]
+    },
+    {
+      "id": "interfaces",
+      "anchor": "milestone-interfaces",
+      "target_window": "End of Q2 2027",
+      "milestone": "Cloudflare: interfaces support PQ tokens and encrypted/authenticated TLS and SSH.",
+      "kind": "Interface capability",
+      "scope_note": "Interface capability.",
+      "announced": "December 3, 2026",
+      "status": "announced",
+      "completion_verified": false,
+      "source_ids": [
+        "source-20"
+      ]
+    },
+    {
+      "id": "completion",
+      "anchor": "milestone-completion",
+      "target_window": "End-2027",
+      "milestone": "Cloudflare: complete PQ migration across its products and internal infrastructure.",
+      "kind": "Broad completion target",
+      "scope_note": "Broad completion target.",
+      "announced": "December 3, 2026",
+      "status": "announced",
+      "completion_verified": false,
+      "source_ids": [
+        "source-20"
+      ]
+    }
+  ],
+  "history": {
+    "microsoft": [
+      {
+        "announced": "2025-08-20",
+        "target": "2033",
+        "source_ids": [
+          "source-78"
+        ]
+      },
+      {
+        "announced": "2026-06-30",
+        "target": "2029",
+        "source_ids": [
+          "source-79"
+        ]
+      }
+    ]
+  },
+  "source_index": "sources.json"
+}
